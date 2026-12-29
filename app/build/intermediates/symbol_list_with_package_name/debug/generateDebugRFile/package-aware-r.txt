@@ -1,0 +1,11 @@
+com.example.cryptotracker
+color app_background
+color ic_launcher_background
+drawable ic_launcher_foreground
+drawable ic_notification
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Theme_CryptoTracker
+xml backup_rules
+xml data_extraction_rules

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.cryptotracker.data.CoinGeckoParsingTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-23T17:48:21.518Z" hostname="nixos" time="0.014">
+  <properties/>
+  <testcase name="marketChartResponse_parsesPricePairsAndIgnoresOtherSeries" classname="com.example.cryptotracker.data.CoinGeckoParsingTest" time="0.011"/>
+  <testcase name="marketsResponse_parsesAndMapsToCoin" classname="com.example.cryptotracker.data.CoinGeckoParsingTest" time="0.002"/>
+  <testcase name="marketsResponse_toleratesNullsAndBlankNames" classname="com.example.cryptotracker.data.CoinGeckoParsingTest" time="0.0"/>
+  <testcase name="marketChartResponse_missingPricesGivesEmptyList" classname="com.example.cryptotracker.data.CoinGeckoParsingTest" time="0.0"/>
+  <testcase name="marketsResponse_nameFallsBackToSymbolWhenBlank" classname="com.example.cryptotracker.data.CoinGeckoParsingTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

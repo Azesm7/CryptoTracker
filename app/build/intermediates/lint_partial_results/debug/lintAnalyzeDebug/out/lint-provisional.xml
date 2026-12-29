@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 9.5.3" type="conditional_incidents">
+
+    <incident
+        id="NotificationPermission"
+        severity="error"
+        message="When targeting Android 13 or higher, posting a permission requires holding the `POST_NOTIFICATIONS` permission">
+        <fix-data missing="android.permission.POST_NOTIFICATIONS"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/cryptotracker/notifications/PriceNotifications.kt"
+            line="98"
+            column="13"
+            startOffset="3964"
+            endLine="98"
+            endColumn="93"
+            endOffset="4044"/>
+    </incident>
+
+</incidents>

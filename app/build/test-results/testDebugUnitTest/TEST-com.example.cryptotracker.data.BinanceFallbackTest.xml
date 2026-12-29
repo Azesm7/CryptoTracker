@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.cryptotracker.data.BinanceFallbackTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-23T17:48:21.474Z" hostname="nixos" time="0.042">
+  <properties/>
+  <testcase name="tickerWithoutMetadata_buildsCoinFromBinanceFields" classname="com.example.cryptotracker.data.BinanceFallbackTest" time="0.008"/>
+  <testcase name="catalog_containsPopularCoins" classname="com.example.cryptotracker.data.BinanceFallbackTest" time="0.001"/>
+  <testcase name="tickerWithMetadata_keepsCoinGeckoMetadataAndTakesPriceFromBinance" classname="com.example.cryptotracker.data.BinanceFallbackTest" time="0.002"/>
+  <testcase name="parseKlines_extractsClosePricesAndSorts" classname="com.example.cryptotracker.data.BinanceFallbackTest" time="0.026"/>
+  <testcase name="catalog_idsAndPairsAreUnique" classname="com.example.cryptotracker.data.BinanceFallbackTest" time="0.0"/>
+  <testcase name="klineParams_matchPeriods" classname="com.example.cryptotracker.data.BinanceFallbackTest" time="0.001"/>
+  <testcase name="errorMessages_describeFallbackFailures" classname="com.example.cryptotracker.data.BinanceFallbackTest" time="0.003"/>
+  <testcase name="tickerWithInvalidPrice_isSkipped" classname="com.example.cryptotracker.data.BinanceFallbackTest" time="0.0"/>
+  <testcase name="parseKlines_skipsBrokenRows" classname="com.example.cryptotracker.data.BinanceFallbackTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

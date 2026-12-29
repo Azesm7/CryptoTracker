@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.cryptotracker.data.CoinRepositoryFallbackTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-23T17:48:21.536Z" hostname="nixos" time="0.166">
+  <properties/>
+  <testcase name="refreshMarkets_binanceInvalidSymbol400_retriesWithFullTickerList" classname="com.example.cryptotracker.data.CoinRepositoryFallbackTest" time="0.141"/>
+  <testcase name="getPriceChart_429_usesBinanceKlinesAndCachesResult" classname="com.example.cryptotracker.data.CoinRepositoryFallbackTest" time="0.004"/>
+  <testcase name="refreshMarkets_fallbackKeepsLogoAndMarketCapFromCoinGecko" classname="com.example.cryptotracker.data.CoinRepositoryFallbackTest" time="0.004"/>
+  <testcase name="toggleFavorite_removesCoinFromAlertSnapshotOnlyWhenUnfavorited" classname="com.example.cryptotracker.data.CoinRepositoryFallbackTest" time="0.002"/>
+  <testcase name="fetchCoinsByIds_429_usesBinanceForMappedFavorites" classname="com.example.cryptotracker.data.CoinRepositoryFallbackTest" time="0.004"/>
+  <testcase name="refreshMarkets_bothSourcesFail_keepsLastGoodCoinsAndShowsCombinedError" classname="com.example.cryptotracker.data.CoinRepositoryFallbackTest" time="0.004"/>
+  <testcase name="refreshMarkets_429_usesBinanceDuringCooldownThenReturnsToCoinGecko" classname="com.example.cryptotracker.data.CoinRepositoryFallbackTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
